@@ -1,0 +1,24 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+*.ipynb_checkpoints
+
+# Environment files
+.env
+*.env
+
+# Dataset (if large)
+data/
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
